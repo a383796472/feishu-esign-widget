@@ -1,8 +1,7 @@
 # Dependencies
 node_modules/
 
-# Build output
-dist/
+# Build output (dist 需要上传给飞书审核)
 dist-ssr/
 
 # Local env files
