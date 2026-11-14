@@ -12,7 +12,7 @@ import type {
   SessionStatus,
 } from '@shared/types'
 
-const BASE_URL = import.meta.env.VITE_API_BASE_URL || ''
+const BASE_URL = process.env.VITE_API_BASE_URL || ''
 
 /**
  * 通用请求封装
